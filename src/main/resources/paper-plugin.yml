@@ -1,7 +1,7 @@
 name: ServerBounties
 version: '${version}'
 main: pt.henrique.serverbounties.ServerBounties
-api-version: "26.3"
+api-version: "26.4"
 description: Bounty and Hitman contract system with proportional rewards and economy integration.
 author: Henrique
 
